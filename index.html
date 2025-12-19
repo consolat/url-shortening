@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- displays site properly based on user's device -->
+    <link rel="icon" type="image/png" sizes="32x32"
+      href="./images/favicon-32x32.png">
+    <title>Frontend Mentor | Shortly URL shortening API Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+
+  </head>
+  <body>
+    <!--HEADER-->
+    <header>
+      <!-- OVERLAY -->
+      <div class="nav_overlay"></div>
+
+      <!--DESKTOP NAVIGATION-->
+      <nav class="navbar flex">
+        <!--LOGO-->
+        <div class="logo_container">
+          <img src="images/logo.svg" class="logo">
+        </div>
+        <!--Nav Links-->
+        <ul class="nav_links flex">
+          <li class="nav_item"><a class="nav_link" href>Features</a></li>
+          <li class="nav_item"><a class="nav_link" href>Pricing</a></li>
+          <li class="nav_item"><a class="nav_link" href>Resources</a></li>
+        </ul>
+
+        <!--Buttons-->
+        <button class="icons_button">
+          <img src="images/icon-hamburger.svg" class="hamburger_icon" alt>
+          <img src="images/icon-close.svg" class="close_icon"
+            style="display: none;">
+        </button>
+
+        <!--CTA Buttons-->
+        <div class="btncta flex">
+          <button class="loginbtn white-bg">Login</button>
+          <button class="signupbtn cyan-bg">Sign up</button>
+        </div>
+
+      </nav>
+      <!--MOBILE NAVIGATION-->
+      <div class="mobile_nav">
+        <ul class="mobile_links">
+          <li class="mobile_nav_item"><a class="nav_link" href>Features</a></li>
+          <li class="mobile_nav_item"><a class="nav_link" href>Pricing</a></li>
+          <li class="mobile_nav_item"><a class="nav_link"
+              href>Resources</a></li>
+        </ul>
+      </div>
+
+    </header>
+
+    <!--HERO SECTION-->
+    <section class="hero-section">
+
+      <div class="hero-content flex">
+        <h1>More than just shorter links</h1>
+
+        <p>
+          Build your brand’s recognition and get detailed insights on how your
+          links are performing.
+        </p>
+
+        <button class="ctabtn cyan-bg">Get Started</button>
+
+      </div>
+
+      <div class="hero-image">
+        <img src="images/illustration-working.svg" alt>
+      </div>
+
+    </section>
+
+    <!--LINK SECTION-->
+    <section class="link-section">
+      <div class="link-container flex">
+        <input type="text" class="link-input"
+          placeholder="Shorten a link here...">
+        <button class="shorten-btn cyan-bg">Shorten It!</button>
+      </div>
+    </section>
+
+    <!--ADVANCED STATISTICS SECTION-->
+    <section class="advanced-statistics">
+      <div class="stat-header">
+        <h2>Advanced Statistics</h2>
+        <p>Track how your links are performing across
+          the web with our advanced statistics dashboard.</p>
+      </div>
+
+      <div class="stats-container">
+        <div class="stats">
+          <div class="stat-image">
+            <img src="images/icon-brand-recognition.svg" alt>
+          </div>
+
+          <div class="stat-content">
+            <h3> Brand Recognition</h3>
+            <p> Boost your brand recognition with each click. Generic links
+              don’t
+              mean a thing. Branded links help instil confidence in your
+              content.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-image">
+            <img src="images/icon-detailed-records.svg" alt>
+          </div>
+
+          <div class="stat-content">
+            <h3>Detailed Records</h3>
+            <p> Gain insights into who is clicking your links. Knowing when and
+              where people engage with your content helps inform better
+              decisions.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat-image">
+            <img src="images/icon-brand-recognition.svg" alt>
+          </div>
+
+          <div class="stat-content">
+            <h3>Fully Customizable</h3>
+            <p>
+              Improve brand awareness and content discoverability through
+              customizable links, supercharging audience engagement..</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="boost-section flex">
+      <h2>Boost your links today</h2>
+      <button class="ctabtn cyan-bg">Get Started</button>
+    </section>
+
+    <footer class="footer-section">
+
+      <div class="footer-container flex">
+        <div class="footer-logo">
+          <img src="images/logo.svg" alt>
+        </div>
+
+        <div class="footer-features">
+          <h3>Features</h3>
+          <ul>
+            <li><a href>Link Shortening</a></li>
+            <li><a href>Branded Links</a></li>
+            <li><a href>Analytics</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-resources">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href>Blog</a></li>
+            <li><a href>Developers</a></li>
+            <li><a href>Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-company">
+          <h3>Company</h3>
+          <ul>
+            <li><a href>About</a></li>
+            <li><a href>Our Team</a></li>
+            <li><a href>Careers</a></li>
+            <li><a href>Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="social-icons flex">
+          <img src="images/icon-facebook.svg" alt>
+          <img src="images/icon-twitter.svg" alt>
+          <img src="images/icon-pinterest.svg" alt>
+          <img src="images/icon-instagram.svg" alt>
+        </div>
+
+      </div>
+
+    </footer>
+  </body>
+</html>
